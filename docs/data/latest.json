@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-16T15:34:28+00:00",
+ "updated": "2026-12-17T11:11:15+00:00",
  "prices": {
   "BTC/USD": {
-   "value": 42937,
-   "change24h_pct": -4.17,
+   "value": 45639,
+   "change24h_pct": 4.04,
    "source": "CoinGecko"
   },
   "ETH/USD": {
-   "value": 1317.68,
-   "change24h_pct": -4.32,
+   "value": 1432.79,
+   "change24h_pct": 4.68,
    "source": "CoinGecko"
   },
   "SOL/USD": {
-   "value": 54.09,
-   "change24h_pct": -1.94,
+   "value": 56.9,
+   "change24h_pct": 2.73,
    "source": "CoinGecko"
   },
   "XRP/USD": {
-   "value": 0.723354,
-   "change24h_pct": -2.5,
+   "value": 0.764766,
+   "change24h_pct": 3.67,
    "source": "CoinGecko"
   },
   "EUR/USD": {
@@ -55,14 +55,14 @@
  "news": {
   "forex": [
    {
-    "title": "Dollar rises for fourth day on economic data and as oil prices jump - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeld2LTNXNUtDZXYtTE1vWVhPdC10VkhSMUZSdWM5NlJRa1FsU2NqUE02d0Mta0ZSc0JPRVh3alBrcnlQWU83eWtVbjFXR1ZHOGV1cXBtUWlWOFZJUHVBSlAwOG5GdFlpNDIzbjg1STB2OEU2V3Q2WTJGOWhLdXZvbHd4N1bSAYoBQVVfeXFMUEFrZlZGRFJVZlpiMllCMTNtVnBsclZDVjEta0YycFVLZ2JiNVlWSGRhZVB6LXNoTjVaVjdnV29WUV9zLTZhLVN3RFRBZGg1MXR4M0hQMnJLX2ZYUmxndkw1VkVtdWxQQ2k0LWFsWkRfRkU4ZzFKTGZPY2VEWVZSNzZaZDhYcmZKNjNR?oc=5",
-    "published": "Mon, 30 Nov 2026 08:00:00 GMT"
-   },
-   {
     "title": "Gold forecast: Fed decision and CPI could expose limits to dollar strength - FOREX.com",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUEpBSXIzdC02cmoxTm9kZlVmenJwU19HSjVCaVpDbm1DcUdidDAwR2REczY5eEdkNk9hb3l2cFRxem5LdGhWNFpsOFkzS3pWSGhHM3EzSlkzZHlkREF1VGdSSzJodmd3aTB2RXdFQXhwaUFNMDFWa1R6UUZzOE1TQmtkNjM3aWxjUXVwMmNHWk5LWDJ5LWZwUk1BNjNZR3FXOTdDeklWUFMtQnFEMmxVU2JQa0l1Mmdz?oc=5",
     "published": "Mon, 07 Dec 2026 16:35:43 GMT"
+   },
+   {
+    "title": "Dollar rises for fourth day on economic data and as oil prices jump - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeld2LTNXNUtDZXYtTE1vWVhPdC10VkhSMUZSdWM5NlJRa1FsU2NqUE02d0Mta0ZSc0JPRVh3alBrcnlQWU83eWtVbjFXR1ZHOGV1cXBtUWlWOFZJUHVBSlAwOG5GdFlpNDIzbjg1STB2OEU2V3Q2WTJGOWhLdXZvbHd4N1bSAYoBQVVfeXFMUEFrZlZGRFJVZlpiMllCMTNtVnBsclZDVjEta0YycFVLZ2JiNVlWSGRhZVB6LXNoTjVaVjdnV29WUV9zLTZhLVN3RFRBZGg1MXR4M0hQMnJLX2ZYUmxndkw1VkVtdWxQQ2k0LWFsWkRfRkU4ZzFKTGZPY2VEWVZSNzZaZDhYcmZKNjNR?oc=5",
+    "published": "Mon, 30 Nov 2026 08:00:00 GMT"
    },
    {
     "title": "US Dollar, Gold, Silver Outlook: 2026 Extremes and Key Levels to Watch - www.stonex.com",
@@ -75,41 +75,46 @@
     "published": "Wed, 25 Feb 2026 08:00:00 GMT"
    },
    {
-    "title": "EUR/USD Price Forecast: Downside extends to trendline support near 1.0700 - www.tmgm.com",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR2JDeUlfLUlNS01KekV4Q3E4bFRvdmZwaGlnZWpteC01Y0Z4LUMwMTRjcUJuZFBhbjhiYmdyck51cUNMU0dhbXo0aWNaRWNadHhXanBfLXA5anVvM2N1eWxUQXBUVTNfbWxnRjNnMUZJMUsxRnRuZDgzR2VWOE41MjJXY1Z5ajRON3o3c3E4WDBNcjhDR0dHNVVEaUtrS1NyaHh4aFhPaERQWndHRFRSY2ZaMXFjYmdUTjJEamtQS2c3eEx4Sk1wVmhYSlRyeC10X21j?oc=5",
-    "published": "Tue, 15 Dec 2026 05:56:17 GMT"
-   },
-   {
     "title": "Gold, Bitcoin and EUR/USD Forecast: Three Fed Scenarios Traders Should Watch - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmU0cXNpQmt1VUpIU2pTQklLVDF3RUtGVV9SV1Q0M1NjaVVzX2JEcUw0cG80aHUxelJrWjZmVjZhWWZHc0VTalFMNHFNd2p1YjFzSmdNZDZCd2ZOeW96VU50YnZfem9MbElCTW5LLXBfUjdqZ2ppUl8xUV9kdnRXV0c0UWRqcWhuNmZaMGZuX1BRODFibU5CMGpESkdFN2dsUU5ZamwwS1M2bmVwUml1VXE1SkFVUjVJNWlfYnRsZVFfYVE?oc=5",
     "published": "Tue, 15 Sep 2026 07:00:00 GMT"
    },
    {
+    "title": "Euro hits 21-month low as upbeat US economic data reinforces hawkish Fed outlook - www.tmgm.com",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeWV2eUl4dUM5UGoxV1pNMWxlTTFtMU5aeFZTelUycG80Z1Y2Qi1oNkc3bHFWSUpheVYzcmNQdEZ0cnllM0NFX1dkVEp5ZEdQSkZuM2xXSHY3TXJJYWZTYzJMM3N6NEl2dy1zQ0Jad0FpX2NzaTFpS1hmVEdpbUV4UndhSXpUWHpMX2xGX2lud241VlB3VjB0b1VuV3dGdFZfNHFaTjR2SHk1b0lfMHljU0NjQWM3MGNMQVZYakYyRnJ3MWs5eDlfME90U1JIZWRpeXh3WjVYVnBIY2FvN3Fr?oc=5",
+    "published": "Wed, 16 Dec 2026 14:10:25 GMT"
+   },
+   {
+    "title": "Gold bounces off YTD low as Fed hike bets, Iran risks cap recovery - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSUVwQV9lbWNEVnc1X0d5ZVZsbEdqdTN1SmVKQVBuVXp0dW9KNlZXaGZ1MmliUE4yVG5OZ3R5YkNhY24zR2drSjJoT0lucm93NTVtRHhhUHlEUVFLNkE0eUgzLTJXd2lFYU9sVU92Q21tS2Q4MVIwZVB5ZWg3REpody1OMnRNSGctZ1llOEdsWTNaZ1NfT3QxNnNjVFc0andWSWdWZEM5akhHM0FueU52MXcxZlpleU8tYmc2TE1GOHNrSGM?oc=5",
+    "published": "Mon, 16 Nov 2026 08:00:00 GMT"
+   },
+   {
     "title": "US dollar outlook: Fed hike priced | FOREX Friday - FOREX.com",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOelVISnI5M3NzUlF5cjNaakloNTZJbTdGVlpPb1FrNkI2OEJmT3R3NmFzb2NTZ1NlZklFbjJreXhfZDlGbGdjczdzcmJxSG53RXFoZVEzZXVuX1AwYU1kNGg5UmdyeXRXbTVXRlFPSmEtUkVUNU85NmhmRXVmVDJqZnRyeC1nbVgtbWp0MTJRVm5ic05pRjkyTg?oc=5",
     "published": "Fri, 27 Nov 2026 17:02:13 GMT"
-   },
-   {
-    "title": "FOMC trading playbook: How a hawkish Fed could impact Nasdaq 100, Gold, EUR/USD and AUD/USD - MarketPulse",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc2NlYVlhbWY2SExxbUZRNXkzSFR2aUc3bVVzazdNU0dnR19EeFBxalpJNGhIaHpVZndjR2hzanFNa2xJaDdURkJHWlpNZ285dXl2WXctSGtQVFZJVmR2MDR6eVMxMEYwUU5SZlllR3JzTmY3R1huM01uRTZldmhnS1VZWkxGMS1aODNDd2g3SHNJTHVuSUN5Sk9oTUZYM1A5dlhOX0RfdE5JczJaMkZRWVBSczBkTFowdklJT2hfUGg?oc=5",
-    "published": "Wed, 17 Jun 2026 07:00:00 GMT"
    }
   ],
   "crypto": [
+   {
+    "title": "Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same? - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUzdtVHFTYUNXdHBpdENIaEwzTVpnUXBpUmpMcDJ2T0JDb3RMU1VYelBtUFNJWWlUdXV5OHhZQl9feGppbHhWODR5OWljcEE1UTZ4QWd2LWNQUGtDUEw2SEpRQWpJc3FMSGVqTGtZeXNpWnczdlI3MFA0VE01dFBoOUg4TWZaQ0todlpaTzdXNkNhTi1mRjlaclktS01hbVY2TlM0d2RXbEVPZjkwU0U0Ni1PTWUxUE94alhtR0FEQnZsd0R0ZklNZQ?oc=5",
+    "published": "Thu, 17 Dec 2026 02:53:00 GMT"
+   },
+   {
+    "title": "Bitcoin and Ethereum ETF Outflows Hit $294 Million: Will Crypto Prices Recover? - Coinpaper",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0wtZDI1NTV1ZTl2RWdmUkZxSl9ock1CVUwzSE9nQkNwcHFyenZkcFJSUEUyMWlCYVJ4UE84dVdUUFZwclRYcE43Y1pYd0MtVlhrcjU4NGFZdXdpcDVXMmdKcDY0anA5WVFEdjlYaW95WTBHUVlMMklhTUVrNGdlekZHUm9qc3Y1dlJLSTJHMUVrRUd0bXVKZVVwS2RYdGtmYWZaekFfTQ?oc=5",
+    "published": "Thu, 17 Dec 2026 09:02:44 GMT"
+   },
    {
     "title": "Crypto ‘crisis’ prompts reappraisal of ETF products and strategies among some investors - Pensions & Investments",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOW1KVmtYb0x5ME12MWdQX1Y3RFpnZ0lYczVnUWZDaXNnM3diTW5fRWxNNzJ0SFg0RG1lTjhYVVVIV20wTFNlQV9hWUhBemMzRXpvTm90aHRvTFd3YjdIMzJGaXhuSVRxZEVDUXUwWlBLSlpYVGRSVzlpWkFjLWhrR05VTEZKbXFWMzVuZHJHRUp2R0NUN2ZWUzgxNDdZUWtBYl9oSEt6YVRrUlJjV09fc0h0ZHlSZ0Nt?oc=5",
     "published": "Mon, 14 Dec 2026 13:00:00 GMT"
    },
    {
-    "title": "Bitcoin Has Lost 30% in a Month. Why Have These 3 Altcoins Held Up Better? - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUzlCT3o0MndRcFlmSEhTdmhlT1RPbkZnZjZ4a01IM0Y5amJrbmxYT2cwNlozeEdvRU96T0tEaUt0YWZPVDRGYkpHeE54WWJyNk9QOE1PZGxfaFktQmlfYTJVUW9zalBmd2ZSMGNpUU1XWUFlMU1hOEpaUFhKS3hQdlE1aHFKZnJkdWFCMFA0Q3ctX2llZjNaMTNEaVZHVDU0R0lSeG9CcGNHR2kzN1ZxVlQwS0d6eGx6ZGRCUmMtNGxqWHBxQm0xRDNR?oc=5",
-    "published": "Tue, 15 Dec 2026 22:09:00 GMT"
-   },
-   {
-    "title": "Why is the crypto market struggling to regain ground? - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMXJVUVZYOE1CQ2lsekNycmZhT04wd0hoRnhCYklva0xvUXdDM3RqbjZYQ2pqU0ExUlJfaURJSjlFNWZ2c2VGX3EtVVphVElmM0hIS0FNYkw3dHNrc0YzN01GRnZXeGpVLVVnSXF4WkJsUEVFTlRmWnBZNktuVEFYUFUtaUh5RjduODc2UjJIY2wxRGE3blBEUzRqbDdxVktHNElISS1MUmNVOTNtTFJKSExLYUMtS0JTZVJZ?oc=5",
-    "published": "Wed, 16 Dec 2026 10:28:09 GMT"
+    "title": "What's driving crypto recovery? - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajI1aFhiUENLU1Nzd1YxTks1bFhBSGEyMW5hMk8xR1VDazNrb3F6M1U3d0l1eVVHSXNnNkRBQ1JfSnFhZENDS3g4ZUJ4cjFCSkZXNHFhYkprUFVBZm1QeE5UTVMwQTZJcXdVT1FlR2VuZDRTNFQ4UFUxYk9FRFhiX09PRURHM3hDbFJiVjhHaGZGc0luRFF3am01bi1aTUlhTC1sN2lZSmpTa3BvQmowUHZvZi1EQjRWd1d2Q0R6d1lWUEkw?oc=5",
+    "published": "Thu, 17 Dec 2026 10:22:37 GMT"
    },
    {
     "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar - Nasdaq",
@@ -117,24 +122,19 @@
     "published": "Tue, 15 Dec 2026 22:02:00 GMT"
    },
    {
-    "title": "Crypto sell-off deepens: Bitcoin tumbles 4%, ETH sheds 2% amid ETF outflows and macroeconomic jitters - The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQTjl3NGN0TlExRHRLUGpsY3RVYV9JZW41a3p5WDdvUGlQQmllWTkzM1ZDZjRsbkgtVmVmUGhEX1JvZ3ZxUnEzWU1xT0Vkc3c4Y21HSGx4YkEtdmkxVTd1bXpVQWhNM0MyS3VqbWpIeWNrMGJ3cUtmejdsVkhfZl9BR1pqckpsc0JOZzJvR1VFaEtwTUtPdVAtNldwRmVXVEFaMkVpLUpKSmhfUkcyZVFtejl6a0VDbU9tRk1uR2t3eVczNE5vakRMQlAwU3U0VnZ3YTNRcmF6TndpOGN4ZHNuYWxQUktwQjNsTmJFdUZ3WUpOd1hmM1lFUUtNeWpaQnNheGdWZmYyclB0UVJyTkVzZ1VfWEhMQdIBmwJBVV95cUxQbzNRSXp2MTRVdTJjR0lfT3FmMS15bFhUdzNNejZ6TllMN1hnOEV3WVNnei0yQjg2RkJKdTJyaERSWWNSTkJfaHQyZlB4ZmtPblpxTFByRWRGVXE3eVBielNEa1RUcUpCS2xvS2NHcGYwZDI1Ml9kVzRCdklOT2lzTXg4NXk0T2NROEZwUmZkd3BPZEcxS2t6cTFudjZRb0ROcml4WHVlZkdJeFUzSXZtWTk4R3NwN1pIZXJWOGJPcXZ4OW11WEZGMWYwMWNaRGNLYng0X0dqVlgzREdYYXJYOHJTVU94X1gtM3hWbzNQTzZlZ0Rqek45OWh6RDhaR3hHekdJOUk3T2g1SHZQbXotZGZDQ1hjdldNdXlR?oc=5",
-    "published": "Wed, 16 Dec 2026 15:11:33 GMT"
+    "title": "The 5 Best Crypto ETFs to Buy for 2027 - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR3Jpdjc0al9xSHltOEtXY1RyaWdtaUNGRDRpeDRQTnBfU3VqRDA3WkxWOEtOQ0hYX0FVRU9ldndvVkExUmkzbWVWejdFZW53N3RKXzlwNHJscUowVTlaaGVKVmtZejNjczZxd1luQXhQU3JhUFVnaXlVRm81TVdvMmRWRQ?oc=5",
+    "published": "Sun, 13 Dec 2026 12:32:02 GMT"
+   },
+   {
+    "title": "Why are Bitcoin, Ethereum and Altcoins crashing today? BTC USD nears $42,000 and ETH USD falls to $1,300 a - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQZEdxNGVZMVg2UlAtS1ZVdlhUbTE5X2lzN3d1eHctb0ZTNk1xdkE1dlE2bkZvSHJFYW9OSUltLXowTFViVGc3d3Y1U0N3TTNuRFpqSm1iZGE2TzFUWmlRUmNtVXdySm9fcm9hNTNEbExUMTlaYzlYMnEzOW83M3RzZThIZnJPOGQ1ZkN6TkJveHplZUd4ZmNuaS1CTmc2b2NFcGJiTTVNTy1oTUlfeHBoc0JKRWd2M3EtRi1VRDF6X3FKZXZyRnBfZ0lpMjVYQ0RkSEdMUC1nZ1FjUmhrZ0FESjF2NFM0ZGVENDBnYUR4enRxS0cxMXN2Qmx0Um9pZDYwZk0zZ1VuZFh1ZHp2WDZQc0llRE1CNFBycHdxOS1yNlVBREVSUDBNSy1hTnJCMDNvZ0ppdURqbWczNjVrY0haV3YtUzFQZTZtZUlpUmtLejUtb3BUdHJub19OONIB4AJBVV95cUxPYWNOOVF5YWs3NVFrVWRtZWg3NEIweTJBbVVZcFpwaV9Yem9pZEZEY1lRby1LazN1V2pfb2JmdFRuSjNra2szNHNBZXRMZzhfTGloZkZWcUNRX1dwNUdmZDhLUlBtLTRjNVQwdE02MUdFRnk0NlZvRi1Lc3BoMV9KUVRPLTUxbGt2M19CX1N3YkNFb2ZvNzFGaTFVdnZiTHEwMjFqLUw4bVdxZ3dMeG5mUmZlSUZ4d1FqRTcyWWp0R2xNQy1EV2tuLTh3Mmhta3RWVFc0Z0FqVFRoN0E1WW5Qbjh3SWUtUXhLU0d4RVVOY0xwVHZYTW5nU0YtT0dYai1ZMjFjdWgyejdocGVvclA5UW5qN3B0M25vVnBNQlR2bG5nS2JQWkFSR0VpRTRCa0VQNXZtcGlRUURFWnlCWTNlc2syNjZhWDU0REZSNmVvanFjRTBuaXpOclM4MS1DRVpt?oc=5",
+    "published": "Wed, 16 Dec 2026 16:55:10 GMT"
    },
    {
     "title": "Nasdaq clears listing path for GraniteShares 3x Bitcoin, Ether ETPs - Crypto News",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56NTdEUWtYT1ZCMkhxS3RWQUxmRXpLX0E0SHJBZFJkM2hQT2ZXZXNLYnFBTVZqcEE5bzZfRlVQdXR2ZDFfbVFSeVgxZWgyZmRjdHBzWkVvbTBqeVhnR1RlTzMtWXhxVU9lOWROZXVjOWtodnNq?oc=5",
     "published": "Wed, 16 Dec 2026 07:00:00 GMT"
-   },
-   {
-    "title": "Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZlRGWmhkaUY4RzVzVUZGODlNQ2dkT2RzVFJhaVdCUjVkUnhaTldSV2doeVpYdHdaQlBWM2lRQkRkaUpTejlHcnhOSGotR2FNSU1NNEVteUItMXZyNTZyUGxqRzlRbnF5YTFyX2VRWFdHZkxEX1pmTHVrY18ya1Axd24tbHJqWUt3Q1hhaTVQWVRPMXhWNHJ3YUJkeEJzTjVyTGM5Tw?oc=5",
-    "published": "Fri, 11 Dec 2026 17:43:33 GMT"
-   },
-   {
-    "title": "Nasdaq Secures SEC Approval to List 3x GraniteShares BTC and Ether ETFs - CoinGape",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRUR6MGhOTjBrUVR3WFJzME5HMEdRVjBiRjFRRnV2WFNfOWI4RTZrWC1USUd0R00yTXRsM0dPTHRoSGVqY195NnFqYVNSdUpkS3dvTFA3cGc5SU9SdE10ZXBON1hfTlFHS0lGQXZMVHh2Q0FEYU5NVkpfZDhGRm0zcTVZOXRSbnJ3Q0E4YVZRWl9TTjlEOTFTTQ?oc=5",
-    "published": "Wed, 16 Dec 2026 10:35:41 GMT"
    }
   ],
   "bourse": [
@@ -142,6 +142,21 @@
     "title": "Tehran Stock Market Index Surpasses 9 Million Points as Dollar Tops 300,000 Toman: 8 outlets compared - NewsCord",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX2JMOWNSUGlpZFhiNGZwNzBUYXF1SWhTakNmVzIybDRIZC1FVEM1TnIxRkdSbUJKcVZwcy0xa0FyQVg3Q1ROZ0NmMUtUTW0tY0NNdnVyMENkRHY1ejhBQW9GMmhtZTZYckc1dkgzYVZYak5FU2ZVM3hmc25jYWN3RWNGaTVDb3RnLVZYSDliSllPS1dmTHJ2aHNZU0czdnFQOXl5RDJEclBWYXlwa1VFSmxKY19lZ0wyRVJjNWpUckhiTHl0eVMxTXREb0ZSUXc?oc=5",
     "published": "Mon, 30 Nov 2026 05:21:02 GMT"
+   },
+   {
+    "title": "Trump gives top US science awards to Elon Musk and other tech executives - صاحب خبر",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS243TWZZMXBfcEZyMFl4TkM2ckc3S0NnX1F5SnhhZ01wYW5tUTZ2NmlZRVZSb0I3Qi0takl6aGRSa2s0R3VhNDNybXZqd2JrTlI5RkZnSHJrMTNoeVJRbVVFOHNlQXVHanhVVHgySUZENmVYTjRuNE1uUzA3cXVWMHBlaktpV1ZMRUc2Mlo3VWNDWlZnWndldnJWOUw3UzA?oc=5",
+    "published": "Wed, 16 Dec 2026 09:27:00 GMT"
+   },
+   {
+    "title": "Israel raids towns, detains dozens of Palestinians in occupied West Bank - صاحب خبر",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0tnbUdFTzUxN0JrdFhic1haZjAyeUpaVHFILXprbzVfalZGcnQwcFZIYmVfbXdNY3QwTk9WZmxmbHMxcmdmNGE2LTk0REd6VnNtOFB0SmVEd0RZN0dBV0dBSk9nanJBcUpOTGRuWGl0TDRYSVRYSFdXUFJiTDFCOGROc3dmc1Y3cFFQYjh1QTBKcERqVE5LSXpNdXF2U0E?oc=5",
+    "published": "Wed, 16 Dec 2026 09:27:00 GMT"
+   },
+   {
+    "title": "Israel kills or wounds Palestinian every 90 minutes in Gaza since ceasefire - صاحب خبر",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVklLTFh6Zmh5Z05MbFNGUFFRMlpVOFdJOVRPVUo5Q0pXREhDNTJJVnBNQk1UdVhoX2kydXVBaklmeWdWeGFlSlFCbm9DZm9SdjhWNHZqNnR1dkJrYWR1X1BUX1lqT0RDeWdhZkptSG5MVmROYnZvbzhBLVQ2OUwzb1RkSFltSTVQOUFoNnNPV1QyS3M2Q3A5VmgyOXY3d010REFPNg?oc=5",
+    "published": "Wed, 16 Dec 2026 09:27:00 GMT"
    }
   ],
   "sport": [
@@ -149,6 +164,11 @@
     "title": "Creatine may help build muscle and strength even without exercise - Science Daily",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxVzVvMXdHZ0xGNFVlRkZFUjNFeWV2VWt6NU9OR3Nla1JDdFFMLWcwZF8ybnBTdE1sTXFIVEhGRDZ0Y0s3UEhhZzdpa09SQXc2YVl0NEg2R2sybE9jWVJqU21RbkpzVXljX0hmaFMzdw?oc=5",
     "published": "Sun, 13 Dec 2026 05:48:12 GMT"
+   },
+   {
+    "title": "Resistance Training Tops Some Muscle Rankings in Older Adults With Sarcopenic Obesity - Bioengineer.org",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDhXZUt2QUVxMTNGYWFva2s5amUxdkVUdU1Dd3RWaXZyV1k2U1JWOVY3NUhpcDdlZEZnX1BEOXhnYVEwVGF4dG9oT2FJamViRFozSEhVUTFpMHZvbnRfOHI4TTRwaV9PelROWlFzM0p4TlFUTHRGOFk4YnNkT1d5dmVJNVBTaEdsVnl0Tk4tMUkxZ055aHNKZngxQlB0YlF4SW5FNnpjSWU2am0xWk1n?oc=5",
+    "published": "Thu, 17 Dec 2026 09:56:15 GMT"
    },
    {
     "title": "Creatine May Build Muscle and Strength After 45—Even If You Don’t Exercise - Health.com",
@@ -179,11 +199,6 @@
     "title": "UNC Expert Explains How Strength Training and Nutrition Can Support Health During Perimenopause - The Des Moines Register",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUXMtZVA0TmpxelY5amdHU1hmamQ4RVZULV82dU8tbnpfRUFSYlo4Rms0ZmR3MVVCdFVFM3RHQjFYWEEyUklzaHpwRmVneFZoRDFGeDFjUkl2aWlKVWVRaGtlNzM1X1JxMDZZQ0dXcFJST0ZzQm1mMDVRMW1ZVzhRaWpDTTZjcjA3RFNYOXMzb1lfWXowYVIxZEprQVozODB4eUZvcXBoV0tLS19hMnJIMDhXSmVSZDctWDRsLTVSajlBUndFY3BlVGg2czNnQmhaejZaS3hwYUh4Rm12M2ZrSXcwRFE5VzEtaEJTSXRR?oc=5",
     "published": "Mon, 21 Sep 2026 07:00:00 GMT"
-   },
-   {
-    "title": "Exercise beats protein powder for keeping muscles youthful - Futurity",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WdTdZZGl1RHdlR3A4N2RBZ3JkbFd1VmsyQ2FsM1N2LXFmY1ozSHpidXpfQmtiZEUyUUJST0dPeW9aMm9Cb2RheWVJWWZwQXBkMUx1Ny1KY19xeFp3Xzg3LVlZNy1nUDZiaVFzMjNsSUdJNkx0MjhKTQ?oc=5",
-    "published": "Wed, 20 May 2026 07:00:00 GMT"
    }
   ],
   "psychology": [
@@ -213,41 +228,36 @@
     "published": "Thu, 08 Oct 2026 07:00:00 GMT"
    },
    {
+    "title": "ASU grad explores how to make mental health care work better for families - ASU News",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUg5N3BxcFJtU1FrbkJnVzRlSTJKN19CUmptR3FJTUtCcEtQMnpqVk1QLXhPeG1HNHJJY1RWSlhrVVVBZExBTFExa1psRGtkdVpFZlNRZVRBdmo4UnZWUTJiNy1HbVhFbjRENjV2dWt0X2JvcjJRNWpTTUF5V3FIa19HYkNtRlk1NFBFNHRSTDhyOV9FcGxCazNzR3YzUFJMMVZJN1hDTnI3VDV0THlyU0ZYbFZJOXM?oc=5",
+    "published": "Thu, 03 Dec 2026 04:58:48 GMT"
+   },
+   {
     "title": "New Frontiers in Psychology study flips mental health paradigm: Proactive brain training builds community resilience before crisis hits - EurekAlert!",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56SVZVdDZ1aURTTjNxQ19LNkJlMmpIdzQ0aEVFYUlyZzNsYzF3elNtQnUzVmkzTVJnaFcyR3hjdE4zNVNpRUcxeVp3eHBsYmd5RlRLcEd1d3RHNWNR?oc=5",
     "published": "Tue, 09 Jun 2026 07:00:00 GMT"
    },
    {
-    "title": "Investigating PhD students’ wellbeing and mental health: towards evidence-led and innovative solutions - Frontiers",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOamhRUTQ0cTFCR3RmLUVTVU9LYXV3TkVSajNZNkZzbEs2VDl4UWpzR1V4UHZlaHdRU3MwemNVdXgzTENiMURZbHNoZmxSQUtqbHNKal9ObjVUejI5SXhfZTY2ZjBqU1JhbnNKWG9aR0xyYzZHbVE1UXQwWGdpVXgzV1RybVBPSHBEQmtCWkVCdFVMZw?oc=5",
-    "published": "Mon, 03 Aug 2026 18:19:17 GMT"
-   },
-   {
-    "title": "Social Media and Mental Health Among Children and Teens - Johns Hopkins Medicine",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEd2bUh2LW5EZ0R0azBuYkh6d01jQVkzSHMzcWJtU1JmZlQ4VE5KckpvVFZfdUItblVtVWtwUnZSeEh0TUMtWVVxRmN6VGNmbzdZX3pzcjlPYnpVNVFHbVNSMFpWZ1pXZ3E2R24zVFZxdnVhYy0yYlB6UnNreGt4cG1jc204al9vLUhHSUtnVDBXbHBqNVpWc193TXJWOHFCNHQw?oc=5",
-    "published": "Thu, 30 Jul 2026 16:06:11 GMT"
+    "title": "Mental Illness Is Clearly Influenced by Personality. But How? - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sOU9qLWFjbG1sZDljdV9XSlljc1pOSTJWNEd6ZVBQdlpQODZMTktIak5OQ3U1Nm93RngtNFIza2JNT2NqaG9PYlJKZEJVV3hSR3JFVkROOVEtaGxRWlVPM0htRzBCeno0eG96cndQdU8yaU9BczJpdXV5UWRJdw?oc=5",
+    "published": "Tue, 24 Nov 2026 08:00:00 GMT"
    }
   ],
   "business": [
+   {
+    "title": "Small Business Loan Statistics And Trends - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYWdObE1wcXVIS3lIcUJHNmgyMWUzdExIejZBeUNYTGxONlJVM0hGM0ZhdGtuUGZnZ09rbTllTTFiNXlaQ3hhVUxRaUpxMjl6ajRKMmdjcWpwZ1QxUjhCR1JRWVhVdDNUVUhycDFEZnVLRENBNk1zcjZOT2xxYWo0allESQ?oc=5",
+    "published": "Wed, 16 Dec 2026 16:05:00 GMT"
+   },
    {
     "title": "78 Small Business Ideas to Start in 2027 - Entrepreneur",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORm1XZmxWYjNXQTJJZnpzcXhTSHRhMHdVZVNjbG4taHZOZk01cEZtRmVSWUNHTFlwekxrcTR1SGd0cWlZQVNnVGtKNGc3Z3JpRjY0VHc0MkNsaGFCRV8tdkYwUlpwdzkxaVQ4WVMwVnBTQlE4Q081QW5IMUV1d2ZobS1sb3d1NUxWX0pNOXh6ckVkUQ?oc=5",
     "published": "Tue, 08 Dec 2026 08:00:00 GMT"
    },
    {
-    "title": "Startup and small business trends across the US in 2026 - presspublications.com",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaFNDNFB0QmI5a1hRRF9JXzdoc0tmclBKY3YwempYa0R0Y3BoRVlzNnE5d1dxZ0hJTzJrUXgza1Y4WlFRQkVtcGJNMlRfd045QXJqa2luanM2TFU1WVVSUzVpU29XUGtxdVRENmRSbDJ2eVhpaWhsUFBENkY4WjNERFpxVlRwQnVCOUdPSkRRZEt4dnlQYWEzWkhoTTlIZk9fSHo4ekhqMGRzcnNlajRZSDFiWG12OEFwQXk4Uw?oc=5",
+    "title": "Startup and small business trends across the US in 2026 - easttexasnews.com",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnFucXVxVUpvbFZkT0JvN0F6UU1tdFlSMUVnUng2RkYyTFhPLXBoV2pUUVFCQm51LXVnWG96RmQ0dWFxWTIzUEdFclp2WUFZSHk2VEFyM25sUDVVRmUxMjVGcDJnRkZVZG9tNlk0Skd0OWx1Y3Q5cVlVZUZKXzVBWV9LTEFHYmZUZjlFNVF1V0YxTXpoSEQxcUJwckszRE9faXlTQlU1bkdyNmt4LThFRllsQ2FrZkdPWUtKVFVGMGlRYkNOUm5VaUhnWmtpdw?oc=5",
     "published": "Thu, 17 Sep 2026 07:00:00 GMT"
-   },
-   {
-    "title": "50 Business Ideas Positioned for Growth in 2026 and Beyond - U.S. Chamber of Commerce",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQei1NOUxoNVNqX2xta0lhUHRBTnV0eWozSGFOY01jNl9SMk50UHNwUkFqZ3pQVUVKMkQ4T2VmUWhRSFNGcmZ5c3ZsRjFxaHBlM2g2aFFOZk1lY0Y5QXFQNF83b2hFdzVKNTRxc1pEcEZ5OWJ1Z2lndUdyNlFzek1LdWhhZw?oc=5",
-    "published": "Wed, 15 Apr 2026 07:00:00 GMT"
-   },
-   {
-    "title": "Top small business ideas for 2026: Start & succeed - Wolters Kluwer",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRcTk2b3V5M1NfdHF2WEVnZFEzOEp0NldtMWZVTG9Zc05nRHB1c3V1bE8wZjNTbU5CRlhQREp1dXRnTkN3OWdlRDM3UlVHLXJZZWRjcVd5bURTcUJVSkhnMGhFbGgwSUZCcGVmb3BQSzBvUExnRmQxWkZoOElQalU?oc=5",
-    "published": "Tue, 06 Jan 2026 15:41:19 GMT"
    },
    {
     "title": "40 Startup Business Ideas That Could Take Off in 2026 - NerdWallet",
@@ -258,6 +268,11 @@
     "title": "Beyond Startup Funding: Are Investors Looking at Established Small Businesses? SMERGERS Examines the Trend - India Technology News",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOTJuVGJtMU9ONEh1bF94bjBmZVpQbVEtQnVmWm1mUEJTM0EtTGF1dmlkTm9XajBrX2dVeUJMVzNLMzNyM2dLVkQ4cDhBY0o0SktLV1p0Q2p3WnRIN0wwUnBWeFNMZVhyOWVoSWlrN29fWUpDa25yTHpnUTMwRElZQk9sQWRoU2R4VDBNem5iRHQ2VktCNVBfRTFodXRTdktuZWhtRUo1WnBVVWEyZGVQdmVIcS1seGRRR1NEbnhFNUtUbnB0QkxGQ1U5UkZHZmIyMWc?oc=5",
     "published": "Thu, 19 Nov 2026 08:00:00 GMT"
+   },
+   {
+    "title": "'Snackification' and Mocktails Among Trends Disrupting Food and Beverage Categories - U.S. Chamber of Commerce",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0wzbDdIY212RWV3bUEwc1dmS085dGZCdlpJdTUwLVViRFFjWEQwdGE0NExmQnktRmRUMlg1a3c0eGpVU3RTcHIwOUU1MlNVVE45T0pGaEtMSXEySWdrbERCX3NMUl85b2ZoR1hKWlFKSklyZ1pkZ1h5M1pVYVBaZ0UxLUloelIxRlhUWEdjM1Z0QXM?oc=5",
+    "published": "Mon, 23 Mar 2026 07:00:00 GMT"
    },
    {
     "title": "AI Business Ideas: 15 Ways to Start in 2027 - Shopify",
