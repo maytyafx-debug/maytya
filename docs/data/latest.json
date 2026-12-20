@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-19T10:14:54+00:00",
+ "updated": "2026-12-20T10:20:15+00:00",
  "prices": {
   "BTC/USD": {
-   "value": 47006,
-   "change24h_pct": 6.28,
+   "value": 46297,
+   "change24h_pct": -1.49,
    "source": "CoinGecko"
   },
   "ETH/USD": {
-   "value": 1567.21,
-   "change24h_pct": 10.16,
+   "value": 1547.04,
+   "change24h_pct": -1.23,
    "source": "CoinGecko"
   },
   "SOL/USD": {
-   "value": 60.1,
-   "change24h_pct": 9.55,
+   "value": 59.62,
+   "change24h_pct": -0.71,
    "source": "CoinGecko"
   },
   "XRP/USD": {
-   "value": 0.797732,
-   "change24h_pct": 5.77,
+   "value": 0.781527,
+   "change24h_pct": -1.83,
    "source": "CoinGecko"
   },
   "EUR/USD": {
@@ -60,11 +60,6 @@
     "published": "Sat, 19 Dec 2026 05:53:47 GMT"
    },
    {
-    "title": "EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - Forex.com",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdmJLRmU5RTNCVjd3N0lweEhlZmJMOUw2dzQzX1VocHdjX3EtTDVZczA1ek5ZbkF1QURPbUE1SnZCTmw3a1dwQWtJQ0toNGh2bEk2WS1jRUNNTzlWSnpjWC05N29URjZyVDZDeUtJT2VaM1ZkQ1ZxZjlxLVZDSERjemswX2tqdk4tSWlmTVhSX2ZrS1d0TktEd2M3RXQzcjlDbWhwUVlmRmJMUzJXZWhjcWd6dw?oc=5",
-    "published": "Fri, 18 Dec 2026 15:05:45 GMT"
-   },
-   {
     "title": "Dollar rises for fourth day on economic data and as oil prices jump - CNBC",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeld2LTNXNUtDZXYtTE1vWVhPdC10VkhSMUZSdWM5NlJRa1FsU2NqUE02d0Mta0ZSc0JPRVh3alBrcnlQWU83eWtVbjFXR1ZHOGV1cXBtUWlWOFZJUHVBSlAwOG5GdFlpNDIzbjg1STB2OEU2V3Q2WTJGOWhLdXZvbHd4N1bSAYoBQVVfeXFMUEFrZlZGRFJVZlpiMllCMTNtVnBsclZDVjEta0YycFVLZ2JiNVlWSGRhZVB6LXNoTjVaVjdnV29WUV9zLTZhLVN3RFRBZGg1MXR4M0hQMnJLX2ZYUmxndkw1VkVtdWxQQ2k0LWFsWkRfRkU4ZzFKTGZPY2VEWVZSNzZaZDhYcmZKNjNR?oc=5",
     "published": "Mon, 30 Nov 2026 08:00:00 GMT"
@@ -85,6 +80,11 @@
     "published": "Mon, 07 Dec 2026 07:02:21 GMT"
    },
    {
+    "title": "Gold forecast: Fed decision and CPI could expose limits to dollar strength - Forex.com",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUEpBSXIzdC02cmoxTm9kZlVmenJwU19HSjVCaVpDbm1DcUdidDAwR2REczY5eEdkNk9hb3l2cFRxem5LdGhWNFpsOFkzS3pWSGhHM3EzSlkzZHlkREF1VGdSSzJodmd3aTB2RXdFQXhwaUFNMDFWa1R6UUZzOE1TQmtkNjM3aWxjUXVwMmNHWk5LWDJ5LWZwUk1BNjNZR3FXOTdDeklWUFMtQnFEMmxVU2JQa0l1Mmdz?oc=5",
+    "published": "Mon, 07 Dec 2026 16:35:43 GMT"
+   },
+   {
     "title": "Gold, Bitcoin and EUR/USD Forecast: Three Fed Scenarios Traders Should Watch - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmU0cXNpQmt1VUpIU2pTQklLVDF3RUtGVV9SV1Q0M1NjaVVzX2JEcUw0cG80aHUxelJrWjZmVjZhWWZHc0VTalFMNHFNd2p1YjFzSmdNZDZCd2ZOeW96VU50YnZfem9MbElCTW5LLXBfUjdqZ2ppUl8xUV9kdnRXV0c0UWRqcWhuNmZaMGZuX1BRODFibU5CMGpESkdFN2dsUU5ZamwwS1M2bmVwUml1VXE1SkFVUjVJNWlfYnRsZVFfYVE?oc=5",
     "published": "Tue, 15 Sep 2026 07:00:00 GMT"
@@ -97,19 +97,19 @@
   ],
   "crypto": [
    {
+    "title": "Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZEtzdEFSMVdmZ0trVHZIR1dtMWF0Y1hnWnA5TENycXZQbUF6ZDBPVU51VVRuOFZ1WFZqdzhlSEhTRjVKdmRDSVRUSExFNVlVS3dqbXNpYndiNU1SM1FWNnJRNEJSZTVKZXhfdmUtTU5Ob0NDdmkyc0hsQm5uTDBReEJOYWVtTG9kamMtUWswSXpYNlBDYk02ZENLV2ZsMndTbnlDNG94dWt6dTROemZiUE9Ua3JPdHhHMm5jOG5HbWtJeU9MaWR1bDdERVNVMVRCUjkxb2pmQlpxSVZIUnNlSXFtekJWWjNvd3gxSw?oc=5",
+    "published": "Sat, 19 Dec 2026 15:19:00 GMT"
+   },
+   {
     "title": "Crypto ETFs shed $842.6M as Bitcoin fund outflows wipe out weekly gains - Crypto News",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzN1dTQU1tVFpvTXdiRndlbDd3cWM1MmRWNkY3RkZXUlR0RTJwTnI0Q19JblBxUUNPSVQ1WW9nOWJ5N29RdUlBT25TNEZxczdWWmRndTF2amF3Z2RrZmVadVBGTjdIclBUeHNjbVdIT2NGeXJMMjVMVEJpTVNhd28?oc=5",
     "published": "Sat, 19 Dec 2026 06:50:00 GMT"
    },
    {
-    "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR2VlQndSRko5Ym12SEY1cU0zak1Jd1JVZ19ISUtNaUhXaGZSc2RZb1J2b0RqWWJKV0tJcmdWQjI0NTJoWHZJYlNmUnVXU2VwS3Z6a0FDMlRvMGtOZHB0MUVMUFRRc01EdmZLcFdBYkZTQXV5WElLQjhTYXplZm9QVHNWbWwzX3IzT0ZqNVRzVmxQUFdSWjhvYTZoVDdYeDR2bEh3OWNyQ1ZRZTdZWF92TlpLM1l6a0U?oc=5",
-    "published": "Thu, 17 Dec 2026 23:04:00 GMT"
-   },
-   {
-    "title": "Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows - Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFN1eE9RWDV4SkJqU21DaXRiVzhtYURLMUpCYjhRYWRYeTJabHZvdXlHWlZIS2FGRFVqejdqQ0JMaFRIYXpST2dLdFNrVXNyQng2U3ZBdExzcm1DWlc0enZUb19xc2ZNNlZMVWt5d0t6VUFPN09ReGFMcWJ5WjMxRTkzamkzUWxxdmVlZ2hNa0txdVpBUW9DbnQxTUVBdWxrbm5QbDNVRnBNR2l5bHdQbVV6aWpHRXJXMDVXTXQxLXpLUFJLb3VmZk9XcHNEaklUdkFpeDhB?oc=5",
-    "published": "Fri, 18 Dec 2026 16:08:44 GMT"
+    "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21rbUY0aWZwbEpIMnhBeHdxeS0zMlVVbXVMTHBwTFBpa1FSS055N05JY3h4WGhKbFhsa0xWczBpakplNUhDN3loMlUyWE1QZElZMlNkcGhwNnFXQTB2QlNyMTZldDlKZUN4YmNNX3cyd1JUakkxaXFEVFAtR1hZZUVzNzJ6YjJXWWFVVUtfZlV5VXRGcHc?oc=5",
+    "published": "Thu, 17 Dec 2026 23:04:06 GMT"
    },
    {
     "title": "Crypto ‘crisis’ prompts reappraisal of ETF products and strategies among some investors - Pensions & Investments",
@@ -117,40 +117,35 @@
     "published": "Mon, 14 Dec 2026 13:00:00 GMT"
    },
    {
-    "title": "Bitcoin ETFs lose $902.4 million as weekly crypto fund outflows reach $842.6 million - PrimeXBT",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSFE1S2dsMHQwMXRKTnhjLWFHeTctM1UyRjhidjFHX0V5R25DeWd4R1ZnTHpmQ1pFdi1RUW9rWkNXMWtHWTJ6NzNhRTRidkg0RlFfa0FoQVZIUXFPbE1ZWWFDSF93MWx4Vy00TjFWamEwaDNsazdIMVlfTzUtb21zWW4wc1A2VmhhLVg0b0dMV3pySFdaTndVYkRDWF9DZlRYR0dPUm1NWVhBc00?oc=5",
-    "published": "Sat, 19 Dec 2026 07:02:00 GMT"
+    "title": "Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows - Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFN1eE9RWDV4SkJqU21DaXRiVzhtYURLMUpCYjhRYWRYeTJabHZvdXlHWlZIS2FGRFVqejdqQ0JMaFRIYXpST2dLdFNrVXNyQng2U3ZBdExzcm1DWlc0enZUb19xc2ZNNlZMVWt5d0t6VUFPN09ReGFMcWJ5WjMxRTkzamkzUWxxdmVlZ2hNa0txdVpBUW9DbnQxTUVBdWxrbm5QbDNVRnBNR2l5bHdQbVV6aWpHRXJXMDVXTXQxLXpLUFJLb3VmZk9XcHNEaklUdkFpeDhB?oc=5",
+    "published": "Fri, 18 Dec 2026 16:08:44 GMT"
    },
    {
-    "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcjJHTGpwanJ4eGpUU2hKYk56Yk9ZQ2lwQ090X19FalM2QXo1WkN6S0Q2bExlVVhPWm1WNHhrTWJZeG15SklIZFFadlRORTlGSElseFpzX1o5eXZiNkZqT3VJSXdOUXVPMjNBTDhYck44a2JNZnZwZWxxQ0p5UlJLSlFyUzl0ZFZJVVRPN1VaakhSUV9iRmptUnVsbUJUQ05GcXh1T3k1SWhBbHNtY2Z2WDBtT0ViTTFSUUFibDF0R2NrZndKTmswQTdOeTVGc0NvZWxzOXFn?oc=5",
-    "published": "Thu, 17 Dec 2026 22:44:06 GMT"
+    "title": "Citi crypto forecast 2027: Bitcoin, Ethereum and ETF inflow outlook - Invezz",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzlickxVMDlBdmRzVm5GREZwQW9nN1kzeVVHVTBDZ3IwZjk5TnVzWDhJU2RrY19tOHhkbzhJZmdqd1FLbzZwWU91dU9RVWJKWWx3aGRXY0hOTWE3VkljTGF4bUw3anh4VVVkR2tTYnRzR0wwLUdlZEtDRnBRVHVEd19VSjFNMVNzSXFUb0lBZ0Y0ZGtLNExnUQ?oc=5",
+    "published": "Sat, 19 Dec 2026 10:26:37 GMT"
    },
    {
-    "title": "Are investors starting to shift from Bitcoin to Ethereum? - Latest news from Azerbaijan",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbnh2S2F5NHdnOU1hMldIWnRTSUt4cTZScTV4WUtkbnhNZVd6LW9PVHB6ZVlyeHBsZjcyZUFwYUh2TXkwQU1QSndRWW5ZeDE2dk5hOEVwZV9zUDR2V0pteDQ1RTRwOHQwdEN3TEM0a0ZiWTdveHJOVUNjRldIOXdVSWRpYw?oc=5",
-    "published": "Sat, 19 Dec 2026 07:58:06 GMT"
+    "title": "Bitcoin Rebounds Near $44,000 Amid $1.06 Billion in ETF Outflows: 9 outlets compared - NewsCord",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNHYwdE90dkpybUVLTXJfMk9va0RneThTbzhTelcyRVpia0tGaFRnc2VNWDktai1fN0k0WGtZcWpyVExxZDZ2YmdJM08yMF93bUtZUE5BTnN4bF9HX0I0d2VodWtrWm5ranpJWkJ0VzRYQ1NnNzJOY3hBbjFYU3g4b2QwbjJ4dFRRU29ITWVybm5XUmRQTGJSVnRzRjdGRXlXWkJXQlBDNkV0dlNOY24zQ0hJbzcwcEswWndfbXp3c0ZsQndXa2tLbW95ZUJGOEE?oc=5",
+    "published": "Thu, 17 Dec 2026 20:55:13 GMT"
    },
    {
-    "title": "Bitcoin Has Lost 30% in a Month. Why Have These 3 Altcoins Held Up Better? - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUzlCT3o0MndRcFlmSEhTdmhlT1RPbkZnZjZ4a01IM0Y5amJrbmxYT2cwNlozeEdvRU96T0tEaUt0YWZPVDRGYkpHeE54WWJyNk9QOE1PZGxfaFktQmlfYTJVUW9zalBmd2ZSMGNpUU1XWUFlMU1hOEpaUFhKS3hQdlE1aHFKZnJkdWFCMFA0Q3ctX2llZjNaMTNEaVZHVDU0R0lSeG9CcGNHR2kzN1ZxVlQwS0d6eGx6ZGRCUmMtNGxqWHBxQm0xRDNR?oc=5",
-    "published": "Tue, 15 Dec 2026 22:09:00 GMT"
+    "title": "Is this the final bottom as Bitcoin, Ethereum and XRP broadly consolidate? - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT3Q0OE9faEFIUjQ5ZEg2OXVwdWZ5Q1BIaHZIT1AxaGdFNUdEajBiam5FWVg5eTBoMHVDYWRKU21acU9lM3pxN1pNakM2QzAxR0ZEYjB3M0FIeWhtY1c1ZDBPOXhXQTlIZkxJVWI0S19LdEtuckhCdjNJZU1aZ0JOSTJiU2pLOE56M2NYSzlBNDlHZGI4X2JmdmtJbTBVSm9jcmZ6ZEJPajhNWDFYTDR4SjhYUk92ZU0zYXJfeGtQSVhkaVJyd0E0UEhrWTNETEU2?oc=5",
+    "published": "Mon, 14 Dec 2026 09:49:36 GMT"
    }
   ],
   "bourse": [
    {
     "title": "Tehran Stock Market Index Surpasses 9 Million Points as Dollar Tops 300,000 Toman: 8 outlets compared - NewsCord",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX2JMOWNSUGlpZFhiNGZwNzBUYXF1SWhTakNmVzIybDRIZC1FVEM1TnIxRkdSbUJKcVZwcy0xa0FyQVg3Q1ROZ0NmMUtUTW0tY0NNdnVyMENkRHY1ejhBQW9GMmhtZTZYckc1dkgzYVZYak5FU2ZVM3hmc25jYWN3RWNGaTVDb3RnLVZYSDliSllPS1dmTHJ2aHNZU0czdnFQOXl5RDJEclBWYXlwa1VFSmxKY19lZ0wyRVJjNWpUckhiTHl0eVMxTXREb0ZSUXc?oc=5",
-    "published": "Mon, 30 Nov 2026 05:21:02 GMT"
+    "published": "Mon, 30 Nov 2026 08:00:00 GMT"
    },
    {
     "title": "Trump gives top US science awards to Elon Musk and other tech executives - صاحب خبر",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS243TWZZMXBfcEZyMFl4TkM2ckc3S0NnX1F5SnhhZ01wYW5tUTZ2NmlZRVZSb0I3Qi0takl6aGRSa2s0R3VhNDNybXZqd2JrTlI5RkZnSHJrMTNoeVJRbVVFOHNlQXVHanhVVHgySUZENmVYTjRuNE1uUzA3cXVWMHBlaktpV1ZMRUc2Mlo3VWNDWlZnWndldnJWOUw3UzA?oc=5",
-    "published": "Wed, 16 Dec 2026 09:27:00 GMT"
-   },
-   {
-    "title": "Israel raids towns, detains dozens of Palestinians in occupied West Bank - صاحب خبر",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0tnbUdFTzUxN0JrdFhic1haZjAyeUpaVHFILXprbzVfalZGcnQwcFZIYmVfbXdNY3QwTk9WZmxmbHMxcmdmNGE2LTk0REd6VnNtOFB0SmVEd0RZN0dBV0dBSk9nanJBcUpOTGRuWGl0TDRYSVRYSFdXUFJiTDFCOGROc3dmc1Y3cFFQYjh1QTBKcERqVE5LSXpNdXF2U0E?oc=5",
     "published": "Wed, 16 Dec 2026 09:27:00 GMT"
    },
    {
@@ -181,9 +176,9 @@
     "published": "Fri, 18 Sep 2026 07:00:00 GMT"
    },
    {
-    "title": "Researchers Found Protein Worked Differently Across These Exercises - MindBodyGreen",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNckFZVFU3V0tHWG9pdTdfNTVVczZqMm9oM055bDdxNzFRYlRhRUNIV0hiQ1pqZVN1VFZBc29rN0RYUmN3bXJrNGpBSW1EM1daUDJzZEhHRS1DREZfY1dlSkRtUGZ1ZjRwaUJvd3VQODZCRXRPd3NxMDBRM21maTFBc2NYVTdhdEs1RXJsZTRhcjM4NWJHZ1FwYWJKNFI5WG0xazhzSGxR?oc=5",
-    "published": "Fri, 16 Oct 2026 07:00:00 GMT"
+    "title": "New Research Reveals The Best Way To Protect Your Brain As You Age - MindBodyGreen",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVJaekl3TDJYZ2FyOXNpQVZ2VXBuRWdvVzU0a0hzMmN0RDlTOWY0ZUdKV2hOaFkwX3dNVjVBUjFkVjJPRXBPLXJVTm5HckRsdTlHRl9QMklwTlVkQkRZcW9WbFBmSFQzc3pzbVBGb21sYWZQLWtWemotWXpXR3M5UzdUX1FtbDlZZmNrcWt6R2QwMi1TSXdnYnN2ZG9LcFFfMWdab2d0YjZmVTBraFFr?oc=5",
+    "published": "Sat, 31 Oct 2026 07:00:00 GMT"
    },
    {
     "title": "How much protein should we really be eating? Five things to know - Stanford Medicine",
@@ -203,9 +198,9 @@
   ],
   "psychology": [
    {
-    "title": "How Reliable Are the Mental Health Tools Used to Assess Psychological Distress? - Mad In America",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUFQ5WUNtY3hKOHluMllaSGR0ZER2c05qSkFoUVV2cnBQaW1rczNlanpmWWFsM3FPanJ4dVJjVUoyYWwyUi1pdWVybHM0UFBIbWtvYlprQnVkaTVtdDUwV2FIZlZMNnpJYnN5LUMwUWNKMFpHQXA1STcwZ0V2YndVdkhmZEJ3b1dSUVZGLXZTQWpBcXZLRHVHM1oxRVF1b3d4NmRkTTdBR1hmTk5rdldRaDZuQzVZaFU?oc=5",
-    "published": "Fri, 18 Dec 2026 11:00:43 GMT"
+    "title": "Ghanaian Psychology Graduates Report Benefits and Gaps in Mental Health Training - Bioengineer.org",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaVdFZmNIbDRoRzNlNk8teDR5ZmR0UFVGWWZFdnRRNVJ4d0dkSEZoaE95blMydEllZEZlMkpPcFlQQjBVeTZpcU90bVdIRDN2WlA5cVZLR2FsYU5mZDhVaUhvSDVLQ2ZzdUt4OTByWnlYLVNnRWxxNUNyNGZqRHFoV3lSWWFBbjNkV0xWMHNXVy1fb3RQMkltVFNaQjBVSl9KRm9XLXJHdU8?oc=5",
+    "published": "Wed, 16 Dec 2026 06:56:22 GMT"
    },
    {
     "title": "WVU study to examine two paths to improving teen mental health - WVU Today",
@@ -213,14 +208,14 @@
     "published": "Wed, 02 Dec 2026 18:00:00 GMT"
    },
    {
-    "title": "Flourishing alongside psychiatric symptoms: a qualitative study on dual-continuum mental health in university students - Frontiers",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd2lYQnpDM0NyM3hINTB6elpqckVhb01KYlA0cFVfVVJ0TjNkb3VXLXczc0lwSkdnT2pfOVdUZGV2cVBueDdsakxTX1YteWc4VjNKSmxMLUVpdVNibWpXM0RHanRsek5wWHJVM0dsZVJoQTkyRVBYcVAySjRIbUVGMWFCMlpaMkZJeDFFWFY2MktHQQ?oc=5",
-    "published": "Sun, 13 Sep 2026 11:45:28 GMT"
-   },
-   {
     "title": "Understanding psychological resilience: a longitudinal environment-wide association study in Hong Kong - Nature",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pRXlrYlBVR01ZbjN0cGxiMWtpY0NMNGJKSGx6NGFQUUJLdWpwWVBvZWZudnVZXzJXd2d2X3VyX1VfNEluakNDRUwxX2ZMcHJvT0NtVGRzVl9mZFFCdE5Z?oc=5",
     "published": "Tue, 20 Oct 2026 07:00:00 GMT"
+   },
+   {
+    "title": "Flourishing alongside psychiatric symptoms: a qualitative study on dual-continuum mental health in university students - Frontiers",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd2lYQnpDM0NyM3hINTB6elpqckVhb01KYlA0cFVfVVJ0TjNkb3VXLXczc0lwSkdnT2pfOVdUZGV2cVBueDdsakxTX1YteWc4VjNKSmxMLUVpdVNibWpXM0RHanRsek5wWHJVM0dsZVJoQTkyRVBYcVAySjRIbUVGMWFCMlpaMkZJeDFFWFY2MktHQQ?oc=5",
+    "published": "Sun, 13 Sep 2026 11:45:28 GMT"
    },
    {
     "title": "Study finds positive parenting teaches children how to experience joy—and could lead to better mental health - Notre Dame News",
@@ -260,6 +255,11 @@
     "published": "Sat, 19 Sep 2026 07:00:00 GMT"
    },
    {
+    "title": "Top small business ideas for 2026: Start & succeed - Wolters Kluwer",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRcTk2b3V5M1NfdHF2WEVnZFEzOEp0NldtMWZVTG9Zc05nRHB1c3V1bE8wZjNTbU5CRlhQREp1dXRnTkN3OWdlRDM3UlVHLXJZZWRjcVd5bURTcUJVSkhnMGhFbGgwSUZCcGVmb3BQSzBvUExnRmQxWkZoOElQalU?oc=5",
+    "published": "Tue, 06 Jan 2026 08:00:00 GMT"
+   },
+   {
     "title": "40 Startup Business Ideas That Could Take Off in 2026 - NerdWallet",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXV2xoekJTM1cwWjRGRGhqZUdCZnRlM3BlNmdBb25lNTV6Uk8wU1ViUXBUUGZmVEZLODB1Z2UwUVI2NllYNjNtWm16R2plZzVkTnNuWFhJUDVpcmZpMTktT0REc296UQ?oc=5",
     "published": "Thu, 29 Jan 2026 08:00:00 GMT"
@@ -273,11 +273,6 @@
     "title": "AI Business Ideas: 15 Ways to Start in 2027 - Shopify",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lSWZmcDR2dzJZbG1zSkxkWFlGRWxlSjJGZ2MyNWxkYTI4NHRSTmNOLUlOd1h1cGlpODdNZTlMOXk3d3B5cHZUcjdRVWswNkh2cjdQVjk5LWxoUQ?oc=5",
     "published": "Thu, 26 Nov 2026 08:00:00 GMT"
-   },
-   {
-    "title": "Top small business ideas for 2026: Start & succeed - Wolters Kluwer",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRcTk2b3V5M1NfdHF2WEVnZFEzOEp0NldtMWZVTG9Zc05nRHB1c3V1bE8wZjNTbU5CRlhQREp1dXRnTkN3OWdlRDM3UlVHLXJZZWRjcVd5bURTcUJVSkhnMGhFbGgwSUZCcGVmb3BQSzBvUExnRmQxWkZoOElQalU?oc=5",
-    "published": "Tue, 06 Jan 2026 08:00:00 GMT"
    },
    {
     "title": "24 Fastest Growing Companies & Startups (November 2026) - Exploding Topics",
